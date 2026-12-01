@@ -93,9 +93,6 @@ Ana sayfa, kamera ve konum izinleri, fotoğraf ekleme, GPS ve adres bilgisi, eks
 
 ![Akıllı Kampüs – Hafta 11 ekran görüntüleri](./Hayrunnisa_Sumer_Hafta11_Akilli_Kampus.jpg)
 
-## Yapay zekâ kullanımı
-
-ChatGPT'den kod açıklamaları, kurulum hatalarının çözümü, renk paletiyle arayüz tasarımı ve beş geliştirme görevinin kodlarının hazırlanması için destek alınmıştır.
 
 ## Gizlilik
 
