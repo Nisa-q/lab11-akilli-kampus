@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "akillikampus",
     "name": "akilli-kampus",
     "slug": "akilli-kampus",
     "version": "1.0.0",
@@ -19,6 +20,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-font"
+    ]
   }
 }
