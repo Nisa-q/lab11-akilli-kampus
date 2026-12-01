@@ -24,15 +24,6 @@ Kampüste karşılaşılan sorunları fotoğraf, açıklama, kategori ve konum b
 
 Kamera ve galeriden fotoğraf ekleme, izin kontrolü, GPS ve adres alma, zorunlu alan doğrulaması, bildirim oluşturma, listeleme, kategori filtreleme, arama, dinamik detay ekranı, harita, harici harita bağlantısı ve onaylı silme. Fotoğraflar dosya alanında, fotoğraf adresleri ve diğer bildirim bilgileri AsyncStorage içinde saklanacak şekilde tasarlanmıştır.
 
-## Yapay zekâ destekli geliştirmeler
-
-1. **Durum güncelleme:** Beklemede, İşlemde ve Çözüldü seçenekleri ile kayıt güncelleme.
-2. **Kampüs haritası:** Bütün bildirimleri kategori renklerine göre işaretleme.
-3. **Paylaşma:** Bildirim metnini ve Google Maps bağlantısını sistem paylaşım ekranına aktarma.
-4. **Düzenleme:** Başlık, açıklama ve kategoriyi değiştirirken fotoğraf ve konumu koruma.
-5. **İstatistikler:** Kategori grafiği, durum dağılımı ve çözüm oranı.
-
-Bu özelliklerin kodları hazırlanmıştır; aşağıdaki ekran görüntüleri ek özelliklerin cihaz üzerinde çalıştığını henüz doğrulamamaktadır.
 
 ## Dosya yapısı
 
@@ -93,7 +84,3 @@ Ana sayfa, kamera ve konum izinleri, fotoğraf ekleme, GPS ve adres bilgisi, eks
 
 ![Akıllı Kampüs – Hafta 11 ekran görüntüleri](./Hayrunnisa_Sumer_Hafta11_Akilli_Kampus.jpg)
 
-
-## Gizlilik
-
-Kayıtlar yerel depolamada tutulur. Ekran görüntüleri gerçek konum bilgisi içerebilir; herkese açık paylaşım öncesinde hassas bilgilerin korunmasına dikkat edilmelidir.
